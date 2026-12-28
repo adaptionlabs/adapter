@@ -51,7 +51,6 @@ export function detectColorLevel(env = process.env, isTTY = Boolean(process.stdo
     termProg.includes('warp') ||
     termProg.includes('alacritty') ||
     termProg.includes('kitty') ||
-    termProg.includes('rex') ||
     Boolean(env.WT_SESSION)
   ) {
     return 'truecolor';
