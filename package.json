@@ -1,0 +1,58 @@
+{
+  "name": "@adaptionlabs/adapter",
+  "version": "0.1.0",
+  "description": "Configure coding agents and harnesses with Adaption Inference",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adaptionlabs/adapter.git"
+  },
+  "homepage": "https://github.com/adaptionlabs/adapter#readme",
+  "keywords": [
+    "adaption",
+    "adaption-inference",
+    "coding-agent",
+    "cli",
+    "claude-code",
+    "pi",
+    "opencode",
+    "codex",
+    "cursor",
+    "llm"
+  ],
+  "bin": {
+    "adaption-adapter": "dist/cli.js",
+    "adapter": "dist/cli.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test test/*.test.ts",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@clack/core": "^0.4.2",
+    "jsonc-parser": "^3.3.1",
+    "sisteransi": "^1.0.5",
+    "yaml": "^2.7.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}
