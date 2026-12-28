@@ -1,6 +1,6 @@
 {
   "name": "@adaptionlabs/adapter",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Configure coding agents and harnesses with Adaption Inference",
   "type": "module",
   "license": "MIT",
